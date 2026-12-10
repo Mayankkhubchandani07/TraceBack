@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.leaflet-container {
+  background: #0b1020 !important;
+  font-family: "Inter", system-ui, sans-serif !important;
+}
+
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+  background: #0e1424 !important;
+  color: #f1f5f9 !important;
+  border: 1px solid #26314d !important;
+}
